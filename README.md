@@ -1,126 +1,165 @@
-# **🎬 Studiovity Shot List & Storyboard AI**
+# **🎬 Studiovity Shooting Schedule Software**
 
-Plan. Visualize. Execute — From Script to Screen.
+Plan Smarter. Shoot Faster. Deliver Better.
 
-Studiovity is an **AI-powered shot listing and storyboarding software** designed for filmmakers, directors, and production teams to streamline pre-production workflows.
+Studiovity is an **AI-powered shooting schedule software** designed for filmmakers, assistant directors, and production teams to plan, organize, and execute film shoots with precision.
 
-Transform your script into a **detailed visual blueprint** with intelligent shot division, AI-generated storyboards, and seamless team collaboration.
+Automatically create **optimized film schedules** by analyzing scenes, locations, cast availability, and resources — all in one unified platform.
 
-🔗 **Explore Product:** [https://studiovity.com/shotlist-storyboard/](https://studiovity.com/shotlist-storyboard/?utm_source=chatgpt.com)
+🔗 **Explore Product:** [https://studiovity.com/video-tv-film-scheduling-software/](https://studiovity.com/video-tv-film-scheduling-software/?utm_source=chatgpt.com)
 
 ---
 
-## **🚀 Features**
+## **🚀 What is a Shooting Schedule?**
 
-### **🎥 AI Shot List Generation**
+A shooting schedule is a **production roadmap** that organizes:
 
-* Automatically convert scripts into structured shot lists  
-* Define camera angles, movements, lens, and lighting  
-* Customize **30+ parameters per shot**
+* Scenes to be shot  
+* Locations  
+* Cast availability  
+* Shoot dates & timelines
 
-### **🖼️ AI Storyboard Creation**
+Studiovity simplifies this complex process with **AI-driven automation and smart scheduling tools**.
 
-* Instantly generate visual storyboards from scripts  
-* Maintain **character consistency across scenes**  
-* Choose styles: Cinematic, Sketch, Anime, Cartoon
+---
 
-### **🎬 Script-to-Visual Workflow**
+## **⚡ Key Features**
 
-* Link shots directly to script scenes  
-* Break down scenes into precise shot divisions  
-* Ensure zero miscommunication on set
+### **🧠 AI Magic Scheduling**
 
-### **📱 Mobile \+ On-Set Access**
+* Automatically generates optimized shooting plans  
+* Analyzes scenes, locations, and cast availability  
+* Reduces shoot days and production costs
 
-* Available on **Web, iOS & Android**  
-* Edit and access shot lists in real-time during shoots
+---
 
-### **🤝 Collaboration & Export**
+### **🎬 Smart Scene Organization**
 
-* Export shot lists & storyboards as **PDF / Excel**  
-* Share with your entire production team  
-* Real-time collaboration & asset management
+* Organize scenes by:  
+  * Location  
+  * Cast  
+  * Sets  
+* Auto-sort sequences for efficient shoot planning
 
-### **🔗 Workflow Integration**
+---
 
-* Integrates with tools like:  
-  * Final Draft  
-  * Celtx  
-  * Slack  
-  * Google Calendar
+### **📅 Episodic & Multi-Project Scheduling**
+
+* Plan multiple scripts in one workspace  
+* Ideal for:  
+  * Web series  
+  * TV shows  
+  * Large productions
+
+---
+
+### **🔗 Shot List & Storyboard Sync**
+
+* Link shot lists directly with schedule  
+* Add:  
+  * Camera angles  
+  * Lens details  
+  * VFX notes  
+* Align creative vision with execution
+
+---
+
+### **📞 One-Click Call Sheet Generation**
+
+* Generate call sheets directly from schedule  
+* Auto-pull scenes, cast, and assets  
+* Keep entire crew aligned daily
+
+---
+
+### **📊 DOOD & Production Reports**
+
+* Generate:  
+  * Shooting schedules  
+  * One-liners  
+  * DOOD (Day Out of Days) reports  
+* Export in PDF / Excel formats
+
+---
+
+### **🔄 Flexible Boneyard Management**
+
+* Store unused or pending scenes  
+* Drag & drop into schedule anytime  
+* Maintain flexibility during production
+
+---
+
+### **📱 Cross-Platform Access**
+
+* Available on:  
+  * Web  
+  * iOS  
+  * Android  
+* Sync schedules in real-time across devices
 
 ---
 
 ## **🧠 Why Studiovity?**
 
-* 🎯 **All-in-one platform** for pre-production  
-* ⚡ AI-powered automation saves hours of manual work  
-* 🎥 Designed for **real film production workflows**  
-* 📊 Improves scheduling, communication, and execution
+* ⚡ AI reduces manual scheduling time  
+* 🎬 Built for real-world film production workflows  
+* 🔗 Fully integrated with script, shot list & call sheets  
+* 📊 Improves team coordination & production efficiency
 
-Studiovity helps filmmakers go from **idea → script → shot → shoot** seamlessly.
+Studiovity connects your **script → breakdown → schedule → call sheet** into one seamless pipeline.
 
 ---
 
 ## **🛠️ Use Cases**
 
 * Feature Films  
-* Short Films  
-* Commercials & Ads  
-* Web Series  
-* YouTube Content Production
+* Web Series & OTT Content  
+* Commercial Shoots  
+* Music Videos  
+* YouTube Productions
 
 ---
 
-## **📦 Product Ecosystem**
+## **🔄 How It Works**
 
-Studiovity is more than just shot listing:
+1. Import or write your script  
+2. Break down scenes automatically  
+3. Generate AI shooting schedule  
+4. Adjust scenes, locations & timing  
+5. Export schedule or create call sheets
+
+---
+
+## **📦 Complete Studiovity Ecosystem**
+
+Studiovity offers a full pre-production suite:
 
 * ✍️ AI Screenwriting  
 * 🎬 Shot List & Storyboard  
-* 📅 Film Scheduling  
+* 📅 Shooting Schedule  
 * 📞 Call Sheets  
 * 💰 Budgeting  
 * 👥 Cast & Crew Management
 
-All tools are connected in **one unified production system**.
-
----
-
-## **⚡ How It Works**
-
-1. Upload your script  
-2. Generate shot list automatically  
-3. Create AI storyboards  
-4. Customize camera & scene details  
-5. Export & collaborate with team
-
----
-
-## **🌍 Built For**
-
-* Filmmakers  
-* Directors  
-* Cinematographers  
-* Production Houses  
-* Film Students
-
----
-
-## **📸 Example Workflow**
-
-Script → Shot Breakdown → Storyboard → Schedule → Shoot 🎬
+All tools work together in a **single production workflow system**.
 
 ---
 
 ## **⭐ Get Started**
 
-👉 [https://studiovity.com/shotlist-storyboard/](https://studiovity.com/shotlist-storyboard/?utm_source=chatgpt.com)
+👉 [https://studiovity.com/video-tv-film-scheduling-software/](https://studiovity.com/video-tv-film-scheduling-software/?utm_source=chatgpt.com)
 
 ---
 
 ## **🤝 Contributing**
 
-We welcome feedback, feature ideas, and collaborations.  
-Feel free to open issues or reach out\!
+We welcome ideas, feature requests, and collaborations.  
+Feel free to open an issue or connect with us\!
+
+---
+
+## **📄 License**
+
+Proprietary Software – © Studiovity Pvt. Ltd.
 
