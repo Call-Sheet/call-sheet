@@ -1,161 +1,144 @@
-# **🎬 Studiovity Shooting Schedule Software**
+# **🎬 Studiovity Call Sheet Software**
 
-Plan Smarter. Shoot Faster. Deliver Better.
+Create. Update. Share — Your Entire Shoot Day in One Click.
 
-Studiovity is an **AI-powered shooting schedule software** designed for filmmakers, assistant directors, and production teams to plan, organize, and execute film shoots with precision.
+Studiovity is a **smart, AI-powered call sheet generator** built for filmmakers, assistant directors, and production teams to streamline daily shoot communication.
 
-Automatically create **optimized film schedules** by analyzing scenes, locations, cast availability, and resources — all in one unified platform.
+Generate **professional, production-ready call sheets** directly from your schedule, script, and shot list — all in seconds.
 
-🔗 **Explore Product:** [https://studiovity.com/video-tv-film-scheduling-software/](https://studiovity.com/video-tv-film-scheduling-software/?utm_source=chatgpt.com)
+🔗 **Explore Product:** [https://studiovity.com/call-sheet-software/](https://studiovity.com/call-sheet-software/)
 
 ---
 
-## **🚀 What is a Shooting Schedule?**
+## **🚀 What is a Call Sheet?**
 
-A shooting schedule is a **production roadmap** that organizes:
+A call sheet is a **daily production document** that tells your cast & crew:
 
-* Scenes to be shot  
-* Locations  
-* Cast availability  
-* Shoot dates & timelines
+* Where to be  
+* When to arrive  
+* What scenes are being shot
 
-Studiovity simplifies this complex process with **AI-driven automation and smart scheduling tools**.
+Studiovity automates this entire process, reducing hours of manual work into minutes.
 
 ---
 
 ## **⚡ Key Features**
 
-### **🧠 AI Magic Scheduling**
+### **🎯 Magic Call Sheet (One-Click Generation)**
 
-* Automatically generates optimized shooting plans  
-* Analyzes scenes, locations, and cast availability  
-* Reduces shoot days and production costs
-
----
-
-### **🎬 Smart Scene Organization**
-
-* Organize scenes by:  
-  * Location  
-  * Cast  
-  * Sets  
-* Auto-sort sequences for efficient shoot planning
+* Instantly generate call sheets from your shooting schedule  
+* Auto-fetch scenes, cast, props, and locations  
+* No manual data entry needed
 
 ---
 
-### **📅 Episodic & Multi-Project Scheduling**
+### **📅 Schedule Integration**
 
-* Plan multiple scripts in one workspace  
-* Ideal for:  
-  * Web series  
-  * TV shows  
-  * Large productions
+* Pull data directly from stripboard & schedule  
+* Sync shot lists, scenes, and production assets  
+* Ensures complete team alignment on shoot day
 
 ---
 
-### **🔗 Shot List & Storyboard Sync**
+### **👥 Cast & Crew Management**
 
-* Link shot lists directly with schedule  
-* Add:  
-  * Camera angles  
-  * Lens details  
-  * VFX notes  
-* Align creative vision with execution
+* Auto-populate cast and crew details  
+* Assign roles, departments, and contacts  
+* Avoid confusion and last-minute coordination issues
 
 ---
 
-### **📞 One-Click Call Sheet Generation**
+### **⏱️ Precise Call Timings**
 
-* Generate call sheets directly from schedule  
-* Auto-pull scenes, cast, and assets  
-* Keep entire crew aligned daily
-
----
-
-### **📊 DOOD & Production Reports**
-
-* Generate:  
-  * Shooting schedules  
-  * One-liners  
-  * DOOD (Day Out of Days) reports  
-* Export in PDF / Excel formats
+* Set exact:  
+  * Arrival time  
+  * Makeup time  
+  * Pickup time  
+  * On-set time  
+* Keeps production running on schedule
 
 ---
 
-### **🔄 Flexible Boneyard Management**
+### **🖨️ Custom Layout & Export**
 
-* Store unused or pending scenes  
-* Drag & drop into schedule anytime  
-* Maintain flexibility during production
+* Customize call sheet layout (show/hide sections)  
+* Generate clean, professional PDFs  
+* Create different versions for cast & crew
 
 ---
 
-### **📱 Cross-Platform Access**
+### **📲 Real-Time Updates & Distribution**
 
-* Available on:  
-  * Web  
-  * iOS  
-  * Android  
-* Sync schedules in real-time across devices
+* Share instantly via mobile or email  
+* Notify crew with real-time updates  
+* Prevent delays due to miscommunication
+
+---
+
+### **🌍 Mobile \+ Cloud Access**
+
+* Available on Web, iOS & Android  
+* Access call sheets anytime, anywhere  
+* Fully synced with production changes
 
 ---
 
 ## **🧠 Why Studiovity?**
 
-* ⚡ AI reduces manual scheduling time  
-* 🎬 Built for real-world film production workflows  
-* 🔗 Fully integrated with script, shot list & call sheets  
-* 📊 Improves team coordination & production efficiency
+* ⚡ Save hours of manual Excel work  
+* 🎬 Built for real film production workflows  
+* 🔄 Real-time collaboration across departments  
+* 📊 Centralized production management system
 
-Studiovity connects your **script → breakdown → schedule → call sheet** into one seamless pipeline.
+Studiovity connects your **script → schedule → call sheet** into one seamless workflow.
 
 ---
 
 ## **🛠️ Use Cases**
 
 * Feature Films  
-* Web Series & OTT Content  
+* TV Shows  
 * Commercial Shoots  
 * Music Videos  
-* YouTube Productions
+* Digital Content Production
 
 ---
 
 ## **🔄 How It Works**
 
-1. Import or write your script  
-2. Break down scenes automatically  
-3. Generate AI shooting schedule  
-4. Adjust scenes, locations & timing  
-5. Export schedule or create call sheets
+1. Create your shooting schedule  
+2. Tag scenes, cast, and locations  
+3. Click **Generate Call Sheet**  
+4. Customize layout & timings  
+5. Share instantly with your crew
 
 ---
 
-## **📦 Complete Studiovity Ecosystem**
+## **📦 Part of Studiovity Ecosystem**
 
-Studiovity offers a full pre-production suite:
+Studiovity is an all-in-one platform including:
 
 * ✍️ AI Screenwriting  
 * 🎬 Shot List & Storyboard  
-* 📅 Shooting Schedule  
+* 📅 Film Scheduling  
 * 📞 Call Sheets  
 * 💰 Budgeting  
-* 👥 Cast & Crew Management
+* 👥 Crew Management
 
-All tools work together in a **single production workflow system**.
+Everything synced in a **single production workflow system**.
 
 ---
 
 ## **⭐ Get Started**
 
-👉 [https://studiovity.com/video-tv-film-scheduling-software/](https://studiovity.com/video-tv-film-scheduling-software/?utm_source=chatgpt.com)
+👉 [https://studiovity.com/call-sheet-software/](https://studiovity.com/call-sheet-software/)
 
 ---
 
 ## **🤝 Contributing**
 
-We welcome ideas, feature requests, and collaborations.  
-Feel free to open an issue or connect with us\!
+We welcome feedback, feature ideas, and collaborations.  
+Feel free to open issues or connect with us\!
 
 ---
 
